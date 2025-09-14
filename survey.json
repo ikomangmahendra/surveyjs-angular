@@ -1,0 +1,40 @@
+{
+  "title": "NPS Survey Question",
+  "logo": "https://surveyjs.io/Content/Images/examples/logo.png",
+  "logoHeight": "60px",
+  "completedHtml": "<h3>Thank you for your feedback</h3>",
+  "pages": [
+    {
+      "name": "page1",
+      "elements": [
+        {
+          "type": "text",
+          "name": "dob",
+          "title": "Date of birth",
+          "validators": [
+            {
+              "type": "expression",
+              "text": "Date should be greather than 1 january 1900",
+              "expression": "{dob} > new Date(1900, 0, 1)"
+            }
+          ],
+          "inputType": "date"
+        },
+        {
+          "type": "text",
+          "name": "dischargeDate",
+          "title": "Discharge Date",
+          "inputType": "date"
+        },
+        {
+          "type": "text",
+          "name": "indexDate",
+          "title": "Index Date",
+          "defaultValueExpression": " new Date(1900, 0, 1)",
+          "inputType": "date"
+        }
+      ]
+    }
+  ],
+  "headerView": "advanced"
+}
